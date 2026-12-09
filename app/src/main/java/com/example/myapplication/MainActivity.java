@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
+
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
@@ -22,7 +23,20 @@ public class MainActivity extends AppCompatActivity {
         loginButton = findViewById(R.id.loginButton);
 
         loginButton.setOnClickListener(v -> {
-            Toast.makeText(this, "Login clicked", Toast.LENGTH_SHORT).show();
+
+            String user = username.getText().toString();
+            String pass = password.getText().toString();
+
+            if (user.isEmpty()) {
+                Toast.makeText(this, "Enter username", Toast.LENGTH_SHORT).show();
+            }
+            else if (pass.isEmpty()) {
+                Toast.makeText(this, "Enter password", Toast.LENGTH_SHORT).show();
+            }
+            else {
+                Toast.makeText(this, "Login successful", Toast.LENGTH_SHORT).show();
+            }
+
         });
     }
 }
