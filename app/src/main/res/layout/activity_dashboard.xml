@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="25dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ClientConnect"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Customer Dashboard"
+        android:textSize="20sp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/addCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Customer"/>
+
+    <Button
+        android:id="@+id/viewCustomers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Customers"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>

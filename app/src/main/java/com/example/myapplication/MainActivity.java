@@ -2,6 +2,7 @@
 package com.example.myapplication;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
@@ -34,7 +35,8 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, "Enter password", Toast.LENGTH_SHORT).show();
             }
             else {
-                Toast.makeText(this, "Login successful", Toast.LENGTH_SHORT).show();
+                Intent i = new Intent(MainActivity.this, DashboardActivity.class);
+                startActivity(i);
             }
 
         });
