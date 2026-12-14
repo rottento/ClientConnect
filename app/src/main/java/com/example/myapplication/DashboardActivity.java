@@ -11,6 +11,7 @@ public class DashboardActivity extends AppCompatActivity {
 
     Button addCustomer, viewCustomers;
 
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -18,6 +19,10 @@ public class DashboardActivity extends AppCompatActivity {
 
         addCustomer = findViewById(R.id.addCustomer);
         viewCustomers = findViewById(R.id.viewCustomers);
+        viewCustomers.setOnClickListener(v -> {
+            Intent i = new Intent(DashboardActivity.this, ViewCustomersActivity.class);
+            startActivity(i);
+        });
 
         addCustomer.setOnClickListener(v -> {
             Intent i = new Intent(DashboardActivity.this, AddCustomerActivity.class);
